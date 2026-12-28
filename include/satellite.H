@@ -10,6 +10,9 @@ class orbit_t
 public:
         ~orbit_t ();
 
+        /// \todo Implement builder pattern
+        // for large objects like satellites
+        // and orbits
         orbit_t (double argumentOfPerigee_,
                  double bstar_,
                  double eccentricity_,
